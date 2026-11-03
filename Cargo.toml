@@ -1,0 +1,14 @@
+[package]
+name = "slog"
+version = "0.1.0"
+edition = "2024"
+description = "Send files between computers as 8-bit-tape-style audio, with sync and FEC"
+
+[dependencies]
+anyhow = "1.0.104"
+clap = { version = "4.6.7", features = ["derive"] }
+cpal = "0.18.2"
+crc32fast = "1.5.4"
+ctrlc = "3.5.2"
+hound = "3.5.1"
+reed-solomon = "0.2.1"
