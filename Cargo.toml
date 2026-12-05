@@ -1,6 +1,6 @@
 [package]
 name = "slog"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 description = "Send files between computers as 8-bit-tape-style audio, with sync and FEC"
 
